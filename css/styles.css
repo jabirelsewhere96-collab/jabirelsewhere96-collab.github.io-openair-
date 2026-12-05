@@ -674,6 +674,30 @@ a.strong:hover {
   border-color: hsl(150 60% 55% / 0.7);
 }
 
+.source-note {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.source-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.noscript {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  margin: 0;
+  padding: 14px 16px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 600 15px/1.4 system-ui, sans-serif;
+  text-align: center;
+}
+
 /* ---------- Range inputs ---------- */
 .range {
   --p: 0%;

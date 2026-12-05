@@ -434,7 +434,8 @@ async function renderMalayalam(r, params) {
             <a role="tab" aria-selected="${tab === 'albums'}" class="tab ${tab === 'albums' ? 'active' : ''}" href="#/malayalam?tab=albums">Top albums</a>
           </div>`
     }
-    <div id="ml-body"><div class="more-wrap"><div class="spinner" aria-label="Loading"></div></div></div>`;
+    <div id="ml-body"><div class="more-wrap"><div class="spinner" aria-label="Loading"></div></div></div>
+    <p class="source-note">Charts, previews and artwork courtesy of <a href="https://music.apple.com/in/browse" target="_blank" rel="noopener">Apple Music</a>. All songs are © their labels.</p>`;
 
   const body = $('#ml-body');
   try {
@@ -561,7 +562,10 @@ function renderAbout() {
       <h2>Malayalam music</h2>
       <p>The <a href="#/malayalam">Malayalam</a> section uses Apple's public iTunes catalog for India. Those songs are copyrighted by their labels, so they play as the official 30-second previews Apple provides. Use <b>Full song</b> on any track to listen to the whole song on Spotify, YouTube or JioSaavn.</p>
       <h2>Your data</h2>
-      <p>You don't need an account. Liked songs, playlists and history are saved only in this browser (localStorage), and nothing is sent to a server.</p>
+      <p>You don't need an account, and there are no ads or trackers. Liked songs, playlists and history are saved only in this browser (localStorage). They never leave your device.</p>
+      <p>To play music, your browser loads songs and covers straight from the Internet Archive (archive.org) and Apple (itunes.apple.com), and the font from Google Fonts. Those services see a normal web request from you, as with any website.</p>
+      <h2>Credits</h2>
+      <p>Free albums: the artists and netlabels in the <a href="https://archive.org/details/netlabels" target="_blank" rel="noopener">Internet Archive Netlabels collection</a>, each under the license shown on its album page. Malayalam charts, previews and artwork: <a href="https://music.apple.com/in/browse" target="_blank" rel="noopener">Apple Music</a>, © the labels. Openair isn't affiliated with the Internet Archive, Apple, Spotify, YouTube or JioSaavn.</p>
       <p><button class="btn ghost" data-action="clear-data">${icon('trash')} Clear all my data</button></p>
       <h2>Keyboard shortcuts</h2>
       <dl class="shortcuts">
